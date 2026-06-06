@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240">
+  <style> .box{fill:#f8fafc;stroke:#0f172a;stroke-width:1.2} .lbl{font:13px sans-serif;fill:#0f172a} .arrow{stroke:#0f172a;stroke-width:1.6;fill:none;marker-end:url(#arrow)} </style>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#0f172a" />
+    </marker>
+  </defs>
+  <text x="10" y="20" class="lbl" style="font-weight:600">OOS Discovery Pipeline</text>
+
+  <rect x="20" y="40" width="220" height="48" rx="6" class="box"/>
+  <text x="30" y="70" class="lbl">Rejected OOS embeddings (h_s)</text>
+
+  <rect x="270" y="40" width="200" height="48" rx="6" class="box"/>
+  <text x="285" y="70" class="lbl">k-means clustering</text>
+
+  <rect x="510" y="40" width="240" height="48" rx="6" class="box"/>
+  <text x="525" y="70" class="lbl">Dependency-based A--O extraction</text>
+
+  <rect x="780" y="40" width="180" height="48" rx="6" class="box"/>
+  <text x="790" y="70" class="lbl">Candidate labels for human review</text>
+
+  <path class="arrow" d="M240,64 L270,64" />
+  <path class="arrow" d="M470,64 L510,64" />
+  <path class="arrow" d="M750,64 L780,64" />
+
+  <text x="30" y="130" class="lbl">Example: cluster with "remind me to call Alice", "set a reminder to call Bob" → candidate: "remind_call"</text>
+</svg>

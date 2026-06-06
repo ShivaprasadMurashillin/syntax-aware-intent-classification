@@ -1,0 +1,86 @@
+{
+  "cluster_labels": {
+    "5": "change_wiper",
+    "2": "order_book",
+    "8": "find_story",
+    "7": "invent_internet",
+    "6": "find_answer",
+    "0": "remove_bolt",
+    "3": "read_message",
+    "1": "find_article",
+    "9": "rate_airport",
+    "4": "tour_city"
+  },
+  "cluster_examples": {
+    "8": [
+      "how much has the dow changed today",
+      "please find today 's most read stories from the new york times todayi",
+      "what big news happened over the weekend",
+      "what is happening in politicsu",
+      "how is my driving"
+    ],
+    "6": [
+      "how many prime numbers are there between 0 and 100",
+      "what is the account number to the internet service i have",
+      "is the earth flat",
+      "what is the amount of blood needed to stay alive",
+      "can you find the answer to number 26 in this algebra two textbook"
+    ],
+    "1": [
+      "can you tell me how to solve simple algebraic equations with one variable",
+      "how do i get red wine out of a couch cushion",
+      "what are some things i can do on the way to work",
+      "how do you treat an iron skillet",
+      "may i finish washing then i give you please"
+    ],
+    "5": [
+      "can you dim the brightness of my screen",
+      "can you see a hdmi cord",
+      "can you put the car in fuel efficient mode",
+      "can you add a bag to my reservation",
+      "can you auto - pilot the car"
+    ],
+    "2": [
+      "what veggies can i pair with mushrooms",
+      "at what age can someone get a card",
+      "what are the different types of tvs",
+      "can you sell stocks for me",
+      "i want to find a new car under $ 25000"
+    ],
+    "7": [
+      "can you tell me who sells dixie paper plates",
+      "who invented the internet",
+      "can you tell me what credit cards i have open",
+      "who won the patriots game last nightu",
+      "who were the superbowl 23 champions"
+    ],
+    "0": [
+      "what is the best way to clean ceiling fans",
+      "what oil is best for chicken",
+      "how to remove a stripped bolt",
+      "is anything being newscasted about the threat of famine in chadu",
+      "what is the best product for removing soap scum"
+    ],
+    "3": [
+      "please tell me the status of the government shutdown",
+      "can you fill in my credit card number on the screen",
+      "do laundry",
+      "read text",
+      "did the supreme court nominee get approvedu"
+    ],
+    "4": [
+      "what is today 's big article in the washington post",
+      "what are yahoo 's top stories right now",
+      "what is the population of south africa",
+      "watch the fbi",
+      "can you give me the most current market news"
+    ],
+    "9": [
+      "show me a list of top rated airlines",
+      "which airports do southwest service around the greater new york city area",
+      "how would you rate the airport i am traveling to",
+      "is the bank open on mlk day",
+      "should i do a complete stop at red lights"
+    ]
+  }
+}

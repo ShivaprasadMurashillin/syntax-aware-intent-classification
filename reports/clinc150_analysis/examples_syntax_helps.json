@@ -1,0 +1,182 @@
+[
+  {
+    "text": "what would the word for grass be in finland",
+    "gold": "translate",
+    "baseline_pred": "definition",
+    "syntax_pred": "translate",
+    "token_count": 9,
+    "depth": 3,
+    "multi_clause": false
+  },
+  {
+    "text": "how much money can i transfer today",
+    "gold": "transfer",
+    "baseline_pred": "exchange_rate",
+    "syntax_pred": "transfer",
+    "token_count": 7,
+    "depth": 3,
+    "multi_clause": false
+  },
+  {
+    "text": "are there any travel bulletins about haiti",
+    "gold": "travel_alert",
+    "baseline_pred": "fun_fact",
+    "syntax_pred": "travel_alert",
+    "token_count": 7,
+    "depth": 3,
+    "multi_clause": false
+  },
+  {
+    "text": "is it ok if i use some of my pto on may 24th to may 29th",
+    "gold": "pto_request",
+    "baseline_pred": "calendar",
+    "syntax_pred": "pto_request",
+    "token_count": 16,
+    "depth": 6,
+    "multi_clause": true
+  },
+  {
+    "text": "when did i last collect my salary",
+    "gold": "payday",
+    "baseline_pred": "income",
+    "syntax_pred": "payday",
+    "token_count": 7,
+    "depth": 2,
+    "multi_clause": true
+  },
+  {
+    "text": "when will my payment be deposited",
+    "gold": "payday",
+    "baseline_pred": "bill_due",
+    "syntax_pred": "payday",
+    "token_count": 6,
+    "depth": 2,
+    "multi_clause": true
+  },
+  {
+    "text": "what is the shipping time for my card",
+    "gold": "replacement_card_duration",
+    "baseline_pred": "bill_due",
+    "syntax_pred": "replacement_card_duration",
+    "token_count": 8,
+    "depth": 4,
+    "multi_clause": false
+  },
+  {
+    "text": "what is the shipping wait for my card",
+    "gold": "replacement_card_duration",
+    "baseline_pred": "how_busy",
+    "syntax_pred": "replacement_card_duration",
+    "token_count": 8,
+    "depth": 3,
+    "multi_clause": false
+  },
+  {
+    "text": "tell time for another city: dallas",
+    "gold": "time",
+    "baseline_pred": "distance",
+    "syntax_pred": "time",
+    "token_count": 7,
+    "depth": 3,
+    "multi_clause": false
+  },
+  {
+    "text": "change name for me",
+    "gold": "change_user_name",
+    "baseline_pred": "change_ai_name",
+    "syntax_pred": "change_user_name",
+    "token_count": 4,
+    "depth": 2,
+    "multi_clause": false
+  },
+  {
+    "text": "am i close to arriving at the post office",
+    "gold": "distance",
+    "baseline_pred": "directions",
+    "syntax_pred": "distance",
+    "token_count": 9,
+    "depth": 6,
+    "multi_clause": false
+  },
+  {
+    "text": "when did i last make a purchase",
+    "gold": "transactions",
+    "baseline_pred": "last_maintenance",
+    "syntax_pred": "transactions",
+    "token_count": 7,
+    "depth": 2,
+    "multi_clause": true
+  },
+  {
+    "text": "please give me the name of a few good options for places to eat dinner tonight",
+    "gold": "restaurant_suggestion",
+    "baseline_pred": "meal_suggestion",
+    "syntax_pred": "restaurant_suggestion",
+    "token_count": 16,
+    "depth": 5,
+    "multi_clause": false
+  },
+  {
+    "text": "i need some suggestions for dinner places tonight",
+    "gold": "restaurant_suggestion",
+    "baseline_pred": "meal_suggestion",
+    "syntax_pred": "restaurant_suggestion",
+    "token_count": 8,
+    "depth": 4,
+    "multi_clause": false
+  },
+  {
+    "text": "is vacation a go",
+    "gold": "pto_request_status",
+    "baseline_pred": "pto_request",
+    "syntax_pred": "pto_request_status",
+    "token_count": 4,
+    "depth": 2,
+    "multi_clause": false
+  },
+  {
+    "text": "how is my vacation looking",
+    "gold": "pto_request_status",
+    "baseline_pred": "pto_balance",
+    "syntax_pred": "pto_request_status",
+    "token_count": 5,
+    "depth": 2,
+    "multi_clause": false
+  },
+  {
+    "text": "tell me my credit raing",
+    "gold": "credit_score",
+    "baseline_pred": "balance",
+    "syntax_pred": "credit_score",
+    "token_count": 5,
+    "depth": 2,
+    "multi_clause": false
+  },
+  {
+    "text": "how do i apply do get myself a visa",
+    "gold": "new_card",
+    "baseline_pred": "international_visa",
+    "syntax_pred": "new_card",
+    "token_count": 9,
+    "depth": 3,
+    "multi_clause": false
+  },
+  {
+    "text": "that checks out",
+    "gold": "yes",
+    "baseline_pred": "order_checks",
+    "syntax_pred": "yes",
+    "token_count": 3,
+    "depth": 1,
+    "multi_clause": true
+  },
+  {
+    "text": "roger that",
+    "gold": "yes",
+    "baseline_pred": "cancel",
+    "syntax_pred": "yes",
+    "token_count": 2,
+    "depth": 1,
+    "multi_clause": true
+  }
+]

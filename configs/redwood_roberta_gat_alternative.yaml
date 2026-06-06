@@ -1,0 +1,37 @@
+# Model Configuration
+model:
+  encoder_name: "roberta-base" # or "roberta-large", "deberta-v3-base"
+  num_labels: 451              # In-scope intents from Redwood dataset
+  gnn_hidden: 256
+  dropout: 0.1
+
+# Data Configuration
+data:
+  train_data_path: "data/redwood_train.json"
+  val_data_path: "data/redwood_test.json" # Using test set for validation during training as per Redwood split
+  oos_test_data_path: "data/oos_clinc.json" # Example OOS data for evaluation
+  cache_dir: "cache/"
+  parsed_dependencies_cache: "cache/parsed_dependencies.pkl"
+
+# Training Configuration
+training:
+  epochs: 5
+  learning_rate: 2e-5
+  weight_decay: 0.01
+  batch_size: 16
+  device: "cuda" # Will be auto-detected if 'cuda' is not available
+  mixed_precision: true # Enable mixed precision for memory efficiency
+
+# OOS Configuration
+oos:
+  method: "threshold" # or "reject_head", "embedding_distance"
+  threshold: 0.7
+  # For clustering (if enabled later)
+  # k_clusters: 10
+  # cluster_label_extractor: "action_object"
+
+# Evaluation Configuration
+evaluation:
+  best_checkpoint: "checkpoints/best_model.pt"
+  # For OOS discovery
+  # run_oos_discovery: false

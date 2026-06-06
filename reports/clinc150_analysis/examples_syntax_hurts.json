@@ -1,0 +1,182 @@
+[
+  {
+    "text": "dog in spanish",
+    "gold": "translate",
+    "baseline_pred": "translate",
+    "syntax_pred": "change_language",
+    "token_count": 3,
+    "depth": 2,
+    "multi_clause": false
+  },
+  {
+    "text": "what is the definiton of auspicious",
+    "gold": "definition",
+    "baseline_pred": "definition",
+    "syntax_pred": "food_last",
+    "token_count": 6,
+    "depth": 3,
+    "multi_clause": false
+  },
+  {
+    "text": "i heard some woman say she was going to yerd me, what's that mean",
+    "gold": "definition",
+    "baseline_pred": "definition",
+    "syntax_pred": "travel_notification",
+    "token_count": 16,
+    "depth": 4,
+    "multi_clause": true
+  },
+  {
+    "text": "is there a reason beyond biology about why humans are alive",
+    "gold": "meaning_of_life",
+    "baseline_pred": "meaning_of_life",
+    "syntax_pred": "are_you_a_bot",
+    "token_count": 11,
+    "depth": 6,
+    "multi_clause": false
+  },
+  {
+    "text": "what are the travel conditions for haiti",
+    "gold": "travel_alert",
+    "baseline_pred": "travel_alert",
+    "syntax_pred": "travel_suggestion",
+    "token_count": 7,
+    "depth": 3,
+    "multi_clause": false
+  },
+  {
+    "text": "what is the shipping status of my replacement card",
+    "gold": "replacement_card_duration",
+    "baseline_pred": "replacement_card_duration",
+    "syntax_pred": "order_status",
+    "token_count": 9,
+    "depth": 4,
+    "multi_clause": false
+  },
+  {
+    "text": "ai, my name is deb please use my name when you talk to me",
+    "gold": "change_user_name",
+    "baseline_pred": "change_user_name",
+    "syntax_pred": "user_name",
+    "token_count": 15,
+    "depth": 5,
+    "multi_clause": true
+  },
+  {
+    "text": "i'd like to make a reservation at rooth chris, can you do that",
+    "gold": "restaurant_reservation",
+    "baseline_pred": "restaurant_reservation",
+    "syntax_pred": "accept_reservations",
+    "token_count": 15,
+    "depth": 5,
+    "multi_clause": true
+  },
+  {
+    "text": "what's my checking look like",
+    "gold": "balance",
+    "baseline_pred": "balance",
+    "syntax_pred": "income",
+    "token_count": 6,
+    "depth": 2,
+    "multi_clause": false
+  },
+  {
+    "text": "when will i arrive at hy-vee",
+    "gold": "distance",
+    "baseline_pred": "distance",
+    "syntax_pred": "flight_status",
+    "token_count": 8,
+    "depth": 2,
+    "multi_clause": true
+  },
+  {
+    "text": "i dont want to listen to this song",
+    "gold": "next_song",
+    "baseline_pred": "next_song",
+    "syntax_pred": "cancel",
+    "token_count": 9,
+    "depth": 4,
+    "multi_clause": false
+  },
+  {
+    "text": "are there good clam places in cleveland",
+    "gold": "restaurant_suggestion",
+    "baseline_pred": "restaurant_suggestion",
+    "syntax_pred": "travel_suggestion",
+    "token_count": 7,
+    "depth": 3,
+    "multi_clause": false
+  },
+  {
+    "text": "what is the updated points that i earned with synovus card",
+    "gold": "rewards_balance",
+    "baseline_pred": "rewards_balance",
+    "syntax_pred": "redeem_rewards",
+    "token_count": 11,
+    "depth": 5,
+    "multi_clause": true
+  },
+  {
+    "text": "what do my visa points look like",
+    "gold": "rewards_balance",
+    "baseline_pred": "rewards_balance",
+    "syntax_pred": "redeem_rewards",
+    "token_count": 7,
+    "depth": 2,
+    "multi_clause": false
+  },
+  {
+    "text": "today my electric bill will be paid, or should be",
+    "gold": "pay_bill",
+    "baseline_pred": "pay_bill",
+    "syntax_pred": "bill_due",
+    "token_count": 11,
+    "depth": 2,
+    "multi_clause": true
+  },
+  {
+    "text": "today is the day i should pay my electric bill",
+    "gold": "pay_bill",
+    "baseline_pred": "pay_bill",
+    "syntax_pred": "bill_due",
+    "token_count": 10,
+    "depth": 4,
+    "multi_clause": false
+  },
+  {
+    "text": "did i stick to my dinner budget",
+    "gold": "spending_history",
+    "baseline_pred": "spending_history",
+    "syntax_pred": "income",
+    "token_count": 7,
+    "depth": 3,
+    "multi_clause": false
+  },
+  {
+    "text": "any new info on my vacation",
+    "gold": "pto_request_status",
+    "baseline_pred": "pto_request_status",
+    "syntax_pred": "pto_balance",
+    "token_count": 6,
+    "depth": 3,
+    "multi_clause": false
+  },
+  {
+    "text": "ya",
+    "gold": "yes",
+    "baseline_pred": "yes",
+    "syntax_pred": "greeting",
+    "token_count": 1,
+    "depth": 0,
+    "multi_clause": false
+  },
+  {
+    "text": "great",
+    "gold": "yes",
+    "baseline_pred": "yes",
+    "syntax_pred": "thank_you",
+    "token_count": 1,
+    "depth": 0,
+    "multi_clause": false
+  }
+]

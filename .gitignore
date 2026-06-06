@@ -1,0 +1,39 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+env/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.DS_Store
+
+data/
+cache/
+checkpoints/
+logs/
+outputs/
+
+# Papers, drafts, and manuscripts (to prevent publishing before publication)
+*.tex
+*.pdf
+docs/paper_draft.md
+papers/
+
+# Transient debug logs & outputs
+batch_overfit.txt
+diag_learning.txt
+train_eval.txt
+presentation/outputs/
+
+# Parent workspace & system caches
+.cache/
+.copilot/
+.lightning_studio/
+.streamlit/
+.wget-hsts
+getting_started.ipynb
+

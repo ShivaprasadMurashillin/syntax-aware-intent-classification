@@ -1,0 +1,11 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 5697.33it/s]
+{
+  "accuracy": 0.9103684010634258,
+  "macro_f1": 0.9070410830362241,
+  "macro_precision": 0.9160430953040943,
+  "macro_recall": 0.9104654222108212,
+  "rejection_rate": 0.07292062044143677,
+  "oos_auroc": 0.8955905019622739,
+  "oos_aupr": 0.9727782066059225
+}

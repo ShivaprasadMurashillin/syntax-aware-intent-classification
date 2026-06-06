@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="220" viewBox="0 0 700 220">
+  <style> .node{fill:#fff;stroke:#1f2937;stroke-width:1.2} .lbl{font:13px sans-serif;fill:#111827} .edge{stroke:#111827;stroke-width:1.6;marker-end:url(#arrow)} </style>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#111827" />
+    </marker>
+  </defs>
+  <text x="10" y="18" class="lbl" style="font-weight:600">Dependency graph (example)</text>
+
+  <!-- Nodes -->
+  <g>
+    <rect x="30" y="50" rx="6" width="80" height="28" class="node"/>
+    <text x="40" y="70" class="lbl">Set</text>
+  </g>
+  <g>
+    <rect x="140" y="50" rx="6" width="100" height="28" class="node"/>
+    <text x="150" y="70" class="lbl">a</text>
+  </g>
+  <g>
+    <rect x="260" y="50" rx="6" width="120" height="28" class="node"/>
+    <text x="275" y="70" class="lbl">reminder</text>
+  </g>
+  <g>
+    <rect x="410" y="50" rx="6" width="80" height="28" class="node"/>
+    <text x="425" y="70" class="lbl">to</text>
+  </g>
+  <g>
+    <rect x="510" y="50" rx="6" width="80" height="28" class="node"/>
+    <text x="525" y="70" class="lbl">call</text>
+  </g>
+  <g>
+    <rect x="610" y="50" rx="6" width="80" height="28" class="node"/>
+    <text x="625" y="70" class="lbl">Alice</text>
+  </g>
+
+  <!-- Edges -->
+  <path class="edge" d="M110,64 L260,64" />
+  <path class="edge" d="M380,64 L510,64" />
+  <path class="edge" d="M380,64 L340,64" />
+  <path class="edge" d="M520,64 L610,64" />
+
+  <!-- Annotations -->
+  <text x="30" y="120" class="lbl">Example edges: Set → reminder, reminder → call, call → Alice</text>
+</svg>

@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 6091.83it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 4455.36it/s]
+{
+  "baseline": {
+    "accuracy": 0.9477777777777778,
+    "macro_f1": 0.9473126191777395
+  },
+  "syntax": {
+    "accuracy": 0.9568888888888889,
+    "macro_f1": 0.9566211330653206
+  },
+  "delta": {
+    "accuracy": 0.00911111111111107,
+    "macro_f1": 0.009308513887581138
+  }
+}

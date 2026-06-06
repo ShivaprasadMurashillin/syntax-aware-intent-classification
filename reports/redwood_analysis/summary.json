@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "accuracy": 0.94,
+    "macro_f1": 0.475462962962963
+  },
+  "syntax": {
+    "accuracy": 0.94,
+    "macro_f1": 0.475462962962963
+  },
+  "delta": {
+    "accuracy": 0.0,
+    "macro_f1": 0.0
+  }
+}

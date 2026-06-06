@@ -1,0 +1,51 @@
+{
+  "length": {
+    "short": {
+      "count": 0,
+      "baseline_accuracy": 0.0,
+      "syntax_accuracy": 0.0,
+      "delta_accuracy": 0.0
+    },
+    "medium": {
+      "count": 33,
+      "baseline_accuracy": 0.9393939393939394,
+      "syntax_accuracy": 0.9090909090909091,
+      "delta_accuracy": -0.030303030303030387
+    },
+    "long": {
+      "count": 17,
+      "baseline_accuracy": 0.9411764705882353,
+      "syntax_accuracy": 1.0,
+      "delta_accuracy": 0.05882352941176472
+    }
+  },
+  "multi_clause": {
+    "single_clause": {
+      "count": 28,
+      "baseline_accuracy": 0.8928571428571429,
+      "syntax_accuracy": 0.9285714285714286,
+      "delta_accuracy": 0.0357142857142857
+    },
+    "multi_clause": {
+      "count": 22,
+      "baseline_accuracy": 1.0,
+      "syntax_accuracy": 0.9545454545454546,
+      "delta_accuracy": -0.045454545454545414
+    }
+  },
+  "dependency_heavy": {
+    "light": {
+      "count": 15,
+      "baseline_accuracy": 0.9333333333333333,
+      "syntax_accuracy": 0.9333333333333333,
+      "delta_accuracy": 0.0
+    },
+    "heavy": {
+      "count": 35,
+      "baseline_accuracy": 0.9428571428571428,
+      "syntax_accuracy": 0.9428571428571428,
+      "delta_accuracy": 0.0
+    }
+  },
+  "depth_threshold": 4
+}
